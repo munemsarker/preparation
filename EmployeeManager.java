@@ -21,10 +21,11 @@ public class EmployeeManager {
             System.out.println("Data Loaded.");
         } else if (args[0].equals("s")) {
             System.out.println("Loading data ...");
-            try {
+            try
+            {
                 BufferedReader r = new BufferedReader(
-                        new InputStreamReader(
-                                new FileInputStream("employees.txt")));
+                new InputStreamReader(
+                new FileInputStream("employees.txt")));
                 String l = r.readLine();
                 System.out.println(l);
                 String e[] = l.split(",");
@@ -119,7 +120,8 @@ public class EmployeeManager {
                         new FileWriter("employees.txt"));
                 w.write(String.join(",", list));
                 w.close();
-            } catch (Exception e) {}
+            }
+            catch (Exception e) {}
             System.out.println("Data Deleted.");
         }
     }
