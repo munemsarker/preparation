@@ -119,7 +119,7 @@ public class EmployeeManager {
                 BufferedWriter w = new BufferedWriter(
                         new FileWriter("employees.txt"));
                 w.write(String.join(",", list));
-                w.close();
+                w.close(); 
             }
             catch (Exception e) {}
             System.out.println("Data Deleted.");
